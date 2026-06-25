@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>✨ Image Gallery</h1>
+
+  
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterSelection('all', this)">All</button>
+    <button class="filter-btn" onclick="filterSelection('nature', this)">Nature</button>
+    <button class="filter-btn" onclick="filterSelection('technology', this)">Technology</button>
+    <button class="filter-btn" onclick="filterSelection('animal', this)">Animal</button>
+    <button class="filter-btn" onclick="filterSelection('city', this)">City</button>
+  </div>
+
+  
+  <div class="gallery">
+
+    
+    <div class="image-box nature">
+      <img src="images/nature1.jpeg" onclick="openLightbox(0)">
+    </div>
+
+    <div class="image-box nature">
+      <img src="images/nature2.jpeg" onclick="openLightbox(1)">
+    </div>
+
+    <div class="image-box nature">
+      <img src="images/nature3.jpeg" onclick="openLightbox(2)">
+    </div>
+
+    <div class="image-box nature">
+      <img src="images/nature4.jpeg" onclick="openLightbox(3)">
+    </div>
+
+    <div class="image-box nature">
+      <img src="images/nature5.jpeg" onclick="openLightbox(4)">
+    </div>
+
+    <!-- Technology -->
+    <div class="image-box technology">
+      <img src="images/tech1.jpeg" onclick="openLightbox(5)">
+    </div>
+
+    <div class="image-box technology">
+      <img src="images/tech2.jpeg" onclick="openLightbox(6)">
+    </div>
+
+    <div class="image-box technology">
+      <img src="images/tech3.jpeg" onclick="openLightbox(7)">
+    </div>
+
+    <div class="image-box technology">
+      <img src="images/tech4.jpeg" onclick="openLightbox(8)">
+    </div>
+
+    <!-- Animal -->
+    <div class="image-box animal">
+      <img src="images/animal1.jpeg" onclick="openLightbox(9)">
+    </div>
+
+    <div class="image-box animal">
+      <img src="images/animal2.webp" onclick="openLightbox(10)">
+    </div>
+
+    <div class="image-box animal">
+      <img src="images/animal3.jpg" onclick="openLightbox(11)">
+    </div>
+
+    <div class="image-box animal">
+      <img src="images/animal4.jpeg" onclick="openLightbox(12)">
+    </div>
+
+    <div class="image-box animal">
+      <img src="images/animal5.jpeg" onclick="openLightbox(13)">
+    </div>
+
+    <!-- City -->
+    <div class="image-box city">
+      <img src="images/city1.jpeg" onclick="openLightbox(14)">
+    </div>
+
+    <div class="image-box city">
+      <img src="images/city2.jpeg" onclick="openLightbox(15)">
+    </div>
+
+    <div class="image-box city">
+      <img src="images/city3.jpeg" onclick="openLightbox(16)">
+    </div>
+
+    <div class="image-box city">
+      <img src="images/city4.jpeg" onclick="openLightbox(17)">
+    </div>
+
+  </div>
+
+  
+  <div id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <img id="lightbox-img" src="" alt="Preview">
+
+    <div class="nav">
+      <button onclick="prevImage()">❮</button>
+      <button onclick="nextImage()">❯</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
